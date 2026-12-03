@@ -33,7 +33,9 @@
                                 <td data-bind="text: telefono"></td>
                                 <td data-bind="text: motivo"></td>
                                 <td data-bind="text: comentarios"></td>
-                                <td></td>
+                                <td>
+                                    <button class="btn btn-link" data-bind="click: $parent.eliminar">Eliminar</button>
+                                </td>
                             </tr>
                         </tbody>
                     </table>

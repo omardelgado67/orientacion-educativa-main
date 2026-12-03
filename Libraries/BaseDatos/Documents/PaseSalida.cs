@@ -15,5 +15,9 @@ public class PaseSalida
     public string parentesco { get; set; } = string.Empty;
     public string motivo { get; set; } = string.Empty;
     public string? comentarios { get; set; }
-    
+
+    public string IdRegistro 
+    {
+        get { return this.Id.Tostring(); }
+    }
 }
