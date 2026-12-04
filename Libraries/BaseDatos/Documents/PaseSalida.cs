@@ -18,6 +18,6 @@ public class PaseSalida
 
     public string IdRegistro 
     {
-        get { return this.Id.Tostring(); }
+        get { return this.Id.ToString(); }
     }
 }
